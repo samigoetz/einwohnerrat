@@ -5,7 +5,7 @@
 <link>https://neuhausen.ch/einwohnerrat</link>
 <description>Vorstösse, Berichte &amp; Anträge sowie Beschlüsse &amp; Protokolle des Einwohnerrats Neuhausen am Rheinfall. Automatisch aufbereitet.</description>
 <language>de-ch</language>
-<lastBuildDate>Tue, 15 Dec 2026 17:40:00 +0100</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 08:58:00 +0100</lastBuildDate>
 <item>
 <title>[Aktuelles] Gemeinderat unterstützt Weihnachtsaktion von Radio Munot</title>
 <link>https://neuhausen.ch/aktuelles</link>
@@ -28,6 +28,18 @@
 <title>[Presse · SHN] Auf dem SIG-Areal wird Platz gemacht für das neue Hotel am Rheinfall</title>
 <link>https://www.shn.ch/region/neuhausen/2026-12-15/auf-dem-sig-areal-wird-platz-gemacht-fuer-das-neue-hotel-am-rheinfall</link>
 <guid isPermaLink="false">pr|15.12.2026|aufdemsigarealwirdplatzgemachtfurdasneuehotelamrheinfall</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+</item>
+<item>
+<title>[Presse · SHN] Die Geschichte Neuhausens via Handy erkunden</title>
+<link>https://www.shn.ch/region/neuhausen/2026-12-15/die-geschichte-neuhausens-via-handy-erkunden</link>
+<guid isPermaLink="false">pr|15.12.2026|diegeschichteneuhausensviahandyerkunden</guid>
+<pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
+</item>
+<item>
+<title>[Presse · Schaffhausen24] Adventszauber für kleine Entdecker</title>
+<link>https://news.google.com/rss/articles/CBMigwFBVV95cUxPQmF1U2RDM3RubzBZaHFndDNrcGVIeVU5SDU4TXp5aHhOcmxiWXBJZHJyano2UHFCS052MENvZHU0dmZ3WE1jZ2JEei15SWFnakEwNXFvMWJURkdqQWpicDhtbDhSLUpiWnRxdTZCT2pkcEJzM21TUzBxcWMyVzJqYWkyQQ?oc=5</link>
+<guid isPermaLink="false">pr|15.12.2026|adventszauberfurkleineentdecker</guid>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
 </item>
 <item>
@@ -74,7 +86,7 @@
 </item>
 <item>
 <title>[Beschluss/Protokoll] Beschlussprotokoll</title>
-<link>https://neuhausen.ch/fileupload/20261210 8. Sitzung Beschlussprotokoll.pdf</link>
+<link>https://neuhausen.ch/fileupload/20261210 8. Sitzung Beschlussprotokoll neu.pdf</link>
 <guid isPermaLink="false">bp|11.12.2026|8. Sitzung|Beschlussprotokoll</guid>
 <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
 </item>
@@ -353,18 +365,6 @@
 <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV0ZrSWtOMFM5VnlaWEhuRU5xbFg0VjdKaURGanI5eHkxZDVXbGxkRkE2cFlUdG1pLWdBd3lYYlZYQS1IaWhrZUZIbHpSd3lfR093UGtfM3djOWROM2RKT0VleDhZSlozeVNXRzJZR0VscmFWUEFDcUVuUlZ4SVc3RzV4RHJsTjExRmNQTlJPV2xEWnc4SGp0X243VC0xNElNMlp5MXZHemplTVloU0VJdlFqMjNpaXhj?oc=5</link>
 <guid isPermaLink="false">pr|30.11.2026|moscheeinschaffhausengeschlossendassteckthinterdergrossrazzi</guid>
 <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Presse · St. Galler Tagblatt] Polizei schliesst Moschee in Neuhausen am Rheinfall nach Terrorverdacht</title>
-<link>https://news.google.com/rss/articles/CBMinwFBVV95cUxQbkV3VVJjT2g4eUc4RjllMVBncXg5emozN0xLRFI4NUE2S0FJd3FSRVBsX0tUTXZMU0dyVEtyZl92RU5SaVowZUR6Qzc2QnN0VlNHWlJOQzJPSGRPMmc4YVZxVUtHNjdSdUhyNVJadlVaTk9Cb2pzLVkxTnVTbE9ZYWRzeHNMZGFDdXdCckM0NVRJSktfYnp2emFqMzQtZXc?oc=5</link>
-<guid isPermaLink="false">pr|30.11.2026|polizeischliesstmoscheeinneuhausenamrheinfallnachterrorverda</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Aktuelles] Abstimmungsresultate vom 29. November 2026</title>
-<link>https://neuhausen.ch/aktuelles</link>
-<guid isPermaLink="false">ak|29.11.2026|Abstimmungsresultate vom 29. November 2026</guid>
-<pubDate>Sun, 29 Nov 2026 12:00:00 +0100</pubDate>
 </item>
 </channel>
 </rss>
