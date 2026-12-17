@@ -5,11 +5,35 @@
 <link>https://neuhausen.ch/einwohnerrat</link>
 <description>Vorstösse, Berichte &amp; Anträge sowie Beschlüsse &amp; Protokolle des Einwohnerrats Neuhausen am Rheinfall. Automatisch aufbereitet.</description>
 <language>de-ch</language>
-<lastBuildDate>Thu, 17 Dec 2026 08:05:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 15:14:00 +0100</lastBuildDate>
+<item>
+<title>[Aktuelles] Öffnungszeiten über die Feiertage</title>
+<link>https://neuhausen.ch/aktuelles</link>
+<guid isPermaLink="false">ak|04.01.2027|Öffnungszeiten über die Feiertage</guid>
+<pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+</item>
 <item>
 <title>[Presse · Schaffhausen24] Stilvoll durch die schönste Zeit des Jahres</title>
 <link>https://news.google.com/rss/articles/CBMijwFBVV95cUxOdkE3YlBWSnZUNWEtUTRQRURfdGVaQW5VcXRVejNUT3hjWjNJVEs2TGdYVEx6ZXExd0V5RmZyRmRBUUV6LWJlTzJWck80VUtPOTIzY2N3QUlERlBld1M3V3NxQk40S1BEZzJTYjd5SERZbHdlUUNUTm03dTFuckZZaUprR0Z3ZG1mVWFibXY1aw?oc=5</link>
 <guid isPermaLink="false">pr|17.12.2026|stilvolldurchdieschonstezeitdesjahres</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+</item>
+<item>
+<title>[Presse · SHN] Nach dem Galgenbucktunnel: Neuhausen gewinnt Platz für Fussgänger und Velo</title>
+<link>https://www.shn.ch/region/neuhausen/2026-12-17/nach-dem-galgenbucktunnel-neuhausen-gewinnt-platz-fuer-fussgaenger-und</link>
+<guid isPermaLink="false">pr|17.12.2026|nachdemgalgenbucktunnelneuhausengewinntplatzfurfussgangerund</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+</item>
+<item>
+<title>[Presse · Schaffhausen24] Ortsdurchfahrt Neuhausen ist weitgehend saniert</title>
+<link>https://news.google.com/rss/articles/CBMikwFBVV95cUxNblNPNmxtbkpEczBWVVh0NXlvbW9ybDdqNEpzR0ZhNDZPblZrUG9IUDZYSkJERmhkSjlybnZxZlhVNGowcnp5REF3QnloZFdvdkQwYlJVd2JSYzNGSU9pRHA4Y2V5aTdLY0ljRG1EWjlVZ1NzM1FFQ0xIWUNOSnQ0WTQyaGF5V29FWGlCUVl3dVVJd0U?oc=5</link>
+<guid isPermaLink="false">pr|17.12.2026|ortsdurchfahrtneuhausenistweitgehendsaniert</guid>
+<pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
+</item>
+<item>
+<title>[Presse · Schaffhausen24] Ein Weihnachtsmarkt soll das Rhyfall Village beleben</title>
+<link>https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmpibm1MUTdvSmIyQ0FBcWxDSF9ESDZpYUpxZzNhdW93ckpoNjEySzkxUHFiT3pVRko2RHNPbWdGRWVSV1Z2ck1PSUt0ekpSbDd6bGNwY2cwOWVpU3hFUW8wRHloQ1czSU42YWxIUnFlejBFYUoxbXZuUE56UTJnZHBnYUlac1pydUI0OGk5b21YbzFpYUdhZzh3?oc=5</link>
+<guid isPermaLink="false">pr|17.12.2026|einweihnachtsmarktsolldasrhyfallvillagebeleben</guid>
 <pubDate>Thu, 17 Dec 2026 12:00:00 +0100</pubDate>
 </item>
 <item>
@@ -22,12 +46,6 @@
 <title>[Aktuelles] Gemeinderat unterstützt Weihnachtsaktion von Radio Munot</title>
 <link>https://neuhausen.ch/aktuelles</link>
 <guid isPermaLink="false">ak|15.12.2026|Gemeinderat unterstützt Weihnachtsaktion von Radio Munot</guid>
-<pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Aktuelles] Öffnungszeiten über die Feiertage</title>
-<link>https://neuhausen.ch/aktuelles</link>
-<guid isPermaLink="false">ak|15.12.2026|Öffnungszeiten über die Feiertage</guid>
 <pubDate>Tue, 15 Dec 2026 12:00:00 +0100</pubDate>
 </item>
 <item>
@@ -346,24 +364,6 @@
 <title>[Presse · tagesschau.de] Baden-Württemberg: Terrorverdacht am Rheinfall: Sechs Festnahmen und eine geschlossene Moschee</title>
 <link>https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTlpzX0FSUXNCY2RMQVN1YXdPSEcxa1hQRFpCWkU5dm4xM3QtcVdPT3RWaGpBWXZvRV9yM0VIajVDb3JKUFJORkxRTXk4bkJnNy1RUEp3MjdTVF84X1dDY2trVW8ybUZiNFlTd0JsWXFUaFdDczVub3NGMWc4T09rejlQUGZpQ28tUDVZbEVtZjYyUG40WHRKT1JhaWpiV3hFV05SekwwcEV4RTZFbTcweVBlbEVjS19KX243dFR0bjFDM3VaamRaU09wckZ4V2FwVVpqTlNZUlhaN1liczRLRA?oc=5</link>
 <guid isPermaLink="false">pr|30.11.2026|badenwurttembergterrorverdachtamrheinfallsechsfestnahmenunde</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Presse · www.bote.ch] Moschee geschlossen: Das steckt hinter der Grossrazzia in der IS-Szene</title>
-<link>https://news.google.com/rss/articles/CBMizAFBVV95cUxNZmpRUmZWeDlaT2p0cFgtUlVoVW9LYlJfTFZ1T3VlXzNBNnN6bXRxSmNoejFPWC14SkVXS0s3TklrN2wyQXhWLVRBODQ3bGdzc2JsODN2cEhhY3Uwd1NIQXdWME0zSXVrMmFUbVNvNUFjRzRqWTRaRnVUMXR2U2xSdUtiTkFhQnpyXzJCb0ZrcklhVmFOUXVuZkp4OUpoVFM5Zmp6eWRyc0FvempfN1ZyS0NiZVQ5Xy1LelZ4b1pSaC1DMVJwN3N1MHg5SXc?oc=5</link>
-<guid isPermaLink="false">pr|30.11.2026|moscheegeschlossendassteckthinterdergrossrazziainderisszene</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Presse · Egerkinger Komitee] Terror-Razzia in Neuhausen SH: Sechs Festnahmen, Moschee geschlossen</title>
-<link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPa2t0UGVKa3B4eTR6TUZ6ZUVEc3lXYlNlR3pVSGJsSTdIVDlQbjVtU1dNU05xd2tCcUdZeG9Ma1BjX1MtbUhmZDMxR1lGSDhBaHJUblFXbHM5X1JsejFkUnY4d0g3TTVCTFhHVVdHVFNvRndxdExKQkg3QUZIRG45Q056TkdpYTI2bTdOR2RFbzJobklKNGlxZlV2RUw?oc=5</link>
-<guid isPermaLink="false">pr|30.11.2026|terrorrazziainneuhausenshsechsfestnahmenmoscheegeschlossen</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Presse · Tages-Anzeiger] Terrorverdacht in drei Kantonen: Fedpol nimmt sechs Personen rund um Neuhausener Moschee fest</title>
-<link>https://news.google.com/rss/articles/CBMipAFBVV95cUxQRjRSWFhydFF5WGNnZWJ5R3RTeUdjZ2pZdFlNZno5ZTJjNUFXLVRNbEV4MEo5NU93SjU2SnhUUmZxbjhERUtGMG9KcW1oR2VxdnNfRC1sN2JrQWpVLUt6QXcyamFFMnNvcWdCV0VnczZldERnQnFvWWJzSEJqRFY4Y3lISXpkNHdEclFmbnVXWDFkZWdnZjVnZ2xzMXlPeUNLRzZLaQ?oc=5</link>
-<guid isPermaLink="false">pr|30.11.2026|terrorverdachtindreikantonenfedpolnimmtsechspersonenrundumne</guid>
 <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
 </item>
 </channel>
