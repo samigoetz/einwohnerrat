@@ -5,12 +5,18 @@
 <link>https://neuhausen.ch/einwohnerrat</link>
 <description>Vorstösse, Berichte &amp; Anträge sowie Beschlüsse &amp; Protokolle des Einwohnerrats Neuhausen am Rheinfall. Automatisch aufbereitet.</description>
 <language>de-ch</language>
-<lastBuildDate>Sun, 20 Dec 2026 13:00:00 +0100</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 18:11:00 +0100</lastBuildDate>
 <item>
 <title>[Aktuelles] Öffnungszeiten über die Feiertage</title>
 <link>https://neuhausen.ch/aktuelles</link>
 <guid isPermaLink="false">ak|04.01.2027|Öffnungszeiten über die Feiertage</guid>
 <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+</item>
+<item>
+<title>[Presse · SHN] Zwei Tage nach der Eröffnung: Neuhausen passt Geschichtspfad nach Kritik an</title>
+<link>https://www.shn.ch/region/neuhausen/2026-12-20/zwei-tage-nach-der-eroeffnung-neuhausen-passt-geschichtspfad-nach</link>
+<guid isPermaLink="false">pr|20.12.2026|zweitagenachdereroffnungneuhausenpasstgeschichtspfadnachkrit</guid>
+<pubDate>Sun, 20 Dec 2026 12:00:00 +0100</pubDate>
 </item>
 <item>
 <title>[Presse · Schaffhauser Bock] Die Erfolgsgeschichte der Clientis-Randenbusse</title>
@@ -358,12 +364,6 @@
 <title>[Presse · Schaffhausen24] Moschee-Schliessung: Keine Hinweise auf Anschlagspläne</title>
 <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxPNFFiX2ZCYkoyM3lyQXZ0YmxhVTZyeTU2MUN3eVRiNGFJZmZ2c2JFc1o0UlVwWHdPaUZGSkZoRWN0dFFYa0VfYlh2Z2VPeHZQRmozeF9YYmFsbnlRVkVUNHJVVThfU2NwQ1pseVlGc2V0cFNKN3BvODRsRjhLcWpPU2xtejBuR0xnY3BHOTBJTUZFQ1NNbDJ4d1NKaEY?oc=5</link>
 <guid isPermaLink="false">pr|30.11.2026|moscheeschliessungkeinehinweiseaufanschlagsplane</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Presse · Schaffhausen24] Schaffhauser Kantonsrat bringt Rheinfall-Gesellschaft auf Kurs</title>
-<link>https://news.google.com/rss/articles/CBMipwFBVV95cUxNRDJueENLU3FKSVRGVGl0cFZVZzdFZzQ2a09FNDlGN254MGdVZm0zLWYxWGFXQ0JsWDUzTGdkeWdpQTJOTjB5cjFjQ3BjbHFWTWFGdUJESUQzVUozT2M4RHY2WFN0MVcwOGNjd1F2OEh4SlFoX1Z2RXNicF9FTkFZeTRiaFB2Q1ZtSzdjQ2Q2QzJkUFhmMWNPOWxiajl5RlpTbjcxSzdoNA?oc=5</link>
-<guid isPermaLink="false">pr|30.11.2026|schaffhauserkantonsratbringtrheinfallgesellschaftaufkurs</guid>
 <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
 </item>
 </channel>
