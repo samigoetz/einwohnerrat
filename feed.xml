@@ -5,12 +5,18 @@
 <link>https://neuhausen.ch/einwohnerrat</link>
 <description>Vorstösse, Berichte &amp; Anträge sowie Beschlüsse &amp; Protokolle des Einwohnerrats Neuhausen am Rheinfall. Automatisch aufbereitet.</description>
 <language>de-ch</language>
-<lastBuildDate>Wed, 23 Dec 2026 23:48:00 +0100</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 04:09:00 +0100</lastBuildDate>
 <item>
 <title>[Aktuelles] Öffnungszeiten über die Feiertage</title>
 <link>https://neuhausen.ch/aktuelles</link>
 <guid isPermaLink="false">ak|04.01.2027|Öffnungszeiten über die Feiertage</guid>
 <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+</item>
+<item>
+<title>[Presse · SHN] Kontroverse um Historischen Pfad in Neuhausen: Verantwortliche weisen Vorwürfe der Vertuschung zurück</title>
+<link>https://www.shn.ch/region/neuhausen/2026-12-24/kontroverse-um-historischen-pfad-in-neuhausen-verantwortliche-weisen</link>
+<guid isPermaLink="false">pr|24.12.2026|kontroverseumhistorischenpfadinneuhausenverantwortlicheweise</guid>
+<pubDate>Thu, 24 Dec 2026 12:00:00 +0100</pubDate>
 </item>
 <item>
 <title>[Bericht &amp; Antrag] Bericht und Antrag des Ratsbüros betreffend Wahl eines Mitglieds für die Verwaltungskommission</title>
@@ -358,12 +364,6 @@
 <title>[Presse · SWR] Terrorverdacht bei Schaffhausen: Polizei nimmt sechs Verdächtige fest</title>
 <link>https://news.google.com/rss/articles/CBMiggJBVV95cUxQRC1zMU1EMFdFUmpweHliN3lvRk0yQjkzbFg3ZjlaZ1pfeXpHUFRJa0pMbFBISHlHYWd0eWh6N19WQ3ZBYU5OeVpqejJvUFF5c2JCRGVTZnVDWGFybUdaYnAwZlpMMWR1Njc3RGkxQ0xRd09Hdk1LLUpodmVTRFgycTdmaDNYVjF1Q09HSTEwazQ3c2I5b0M5VlFVdHp5UnVob3NERkdQeklmRmt1ZjVVOFF4dGF3UW5JeGdWU09TR2g5c3lMQkpwYnRkVVl2X0dXLVBzR2RJM05NWlROaFRoY05ILTlPSjFTMGk1SFdJeTBRR1hxZFF5RFkzWGZTN28yX1E?oc=5</link>
 <guid isPermaLink="false">pr|30.11.2026|terrorverdachtbeischaffhausenpolizeinimmtsechsverdachtigefes</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Presse · Schaffhausen24] Polizei schliesst Moschee in Neuhausen</title>
-<link>https://news.google.com/rss/articles/CBMihwFBVV95cUxPSi14WVNKejlaRHJjSTJhSEpzcWhPWXhSMndvNm9ZRUN6b2RDOVd1YnRsdGlSOGxPUEhjLTNjVTk2NU1hY05yUmhSckhpeDhmQlhFTm50RExTck5JT2tvSThRcjRXZVZzWTFYT1Ficm1DMXB6eG9vN2lQWFVQdUNiZThVV1V2dG8?oc=5</link>
-<guid isPermaLink="false">pr|30.11.2026|polizeischliesstmoscheeinneuhausen</guid>
 <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
 </item>
 </channel>
