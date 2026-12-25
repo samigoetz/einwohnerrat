@@ -5,7 +5,7 @@
 <link>https://neuhausen.ch/einwohnerrat</link>
 <description>Vorstösse, Berichte &amp; Anträge sowie Beschlüsse &amp; Protokolle des Einwohnerrats Neuhausen am Rheinfall. Automatisch aufbereitet.</description>
 <language>de-ch</language>
-<lastBuildDate>Fri, 25 Dec 2026 00:25:00 +0100</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 06:44:00 +0100</lastBuildDate>
 <item>
 <title>[Aktuelles] Öffnungszeiten über die Feiertage</title>
 <link>https://neuhausen.ch/aktuelles</link>
@@ -217,6 +217,12 @@
 <pubDate>Fri, 11 Dec 2026 12:00:00 +0100</pubDate>
 </item>
 <item>
+<title>[Presse · MeteoSchweiz] Wetter Neuhausen am Rheinfall 8212</title>
+<link>https://news.google.com/rss/articles/CBMihwFBVV95cUxQNHlnMHFXYnp3S3lvbnNBMWVUaWQtQUc0dktxbjhpYnVXMXpsZjVZZnJKUlBZTTBYY29ndnV1WVlQVU9oX3hfaWNUaUpzbVBValdmaWczWVlZWXZzc2lRQXRQcmdNbzV4RFk2dUtnaWxObkc1WFZvTFF4X05jd0xVQW8tclJXRW8?oc=5</link>
+<guid isPermaLink="false">pr|10.12.2026|wetterneuhausenamrheinfall8212</guid>
+<pubDate>Thu, 10 Dec 2026 12:00:00 +0100</pubDate>
+</item>
+<item>
 <title>[Presse · Schaffhausen24] Auf dem Randen wird es elektrisch</title>
 <link>https://news.google.com/rss/articles/CBMigAFBVV95cUxOZFljMEtkalY4cE5CdkpKN0VnaThQRmdPVWp4ZEpDTGZlNU1SbEVmc2ZtMkV2bjZfbno3TkhuSG5OUnhxc0xBMk9FUUFUZzNfWF9Od0RoNEJFaFl5Y1U2SHE0NkFTVE5tTGJpYVptM0Uya2RuMUpjd2VYQmJlWGc2dA?oc=5</link>
 <guid isPermaLink="false">pr|09.12.2026|aufdemrandenwirdeselektrisch</guid>
@@ -358,12 +364,6 @@
 <title>[Presse · Blick] Terrorismus: Durchsuchungen und Festnahmen in drei Kantonen</title>
 <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxOOVpaSmRuWmlnSFVmaDlEU0V3ZkJSTkI5SWNJbU1FQ2NjbHNKbVFFZjRnSXRCanRHbWg5M0Jyc2l2N0JCcFV0TV9FZTgwckNfQXpwdE5jMkpOY2FfbU5SM1RtdjNWMUYwYUlxRUVMcU5URFg0U1NkbWhkRkQyMzRyM29jM0RHWDlvb1BIcFZIdmJQajdCNm0wZzhGNEZhOXYy?oc=5</link>
 <guid isPermaLink="false">pr|30.11.2026|terrorismusdurchsuchungenundfestnahmenindreikantonen</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Presse · SWR] Terrorverdacht bei Schaffhausen: Polizei nimmt sechs Verdächtige fest</title>
-<link>https://news.google.com/rss/articles/CBMiggJBVV95cUxQRC1zMU1EMFdFUmpweHliN3lvRk0yQjkzbFg3ZjlaZ1pfeXpHUFRJa0pMbFBISHlHYWd0eWh6N19WQ3ZBYU5OeVpqejJvUFF5c2JCRGVTZnVDWGFybUdaYnAwZlpMMWR1Njc3RGkxQ0xRd09Hdk1LLUpodmVTRFgycTdmaDNYVjF1Q09HSTEwazQ3c2I5b0M5VlFVdHp5UnVob3NERkdQeklmRmt1ZjVVOFF4dGF3UW5JeGdWU09TR2g5c3lMQkpwYnRkVVl2X0dXLVBzR2RJM05NWlROaFRoY05ILTlPSjFTMGk1SFdJeTBRR1hxZFF5RFkzWGZTN28yX1E?oc=5</link>
-<guid isPermaLink="false">pr|30.11.2026|terrorverdachtbeischaffhausenpolizeinimmtsechsverdachtigefes</guid>
 <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
 </item>
 </channel>
