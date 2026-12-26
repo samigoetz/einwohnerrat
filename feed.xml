@@ -5,12 +5,18 @@
 <link>https://neuhausen.ch/einwohnerrat</link>
 <description>Vorstösse, Berichte &amp; Anträge sowie Beschlüsse &amp; Protokolle des Einwohnerrats Neuhausen am Rheinfall. Automatisch aufbereitet.</description>
 <language>de-ch</language>
-<lastBuildDate>Sat, 26 Dec 2026 06:39:00 +0100</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 13:50:00 +0100</lastBuildDate>
 <item>
 <title>[Aktuelles] Öffnungszeiten über die Feiertage</title>
 <link>https://neuhausen.ch/aktuelles</link>
 <guid isPermaLink="false">ak|04.01.2027|Öffnungszeiten über die Feiertage</guid>
 <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+</item>
+<item>
+<title>[Presse · Schaffhauser AZ] «Ein armer Siech»</title>
+<link>https://www.shaz.ch/2026/12/26/ein-armer-siech/</link>
+<guid isPermaLink="false">pr|26.12.2026|einarmersiech</guid>
+<pubDate>Sat, 26 Dec 2026 12:00:00 +0100</pubDate>
 </item>
 <item>
 <title>[Presse · SHN] Kontroverse um Historischen Pfad in Neuhausen: Verantwortliche weisen Vorwürfe der Vertuschung zurück</title>
@@ -358,12 +364,6 @@
 <title>[Presse · Watson] Polizei schliesst Moschee in Neuhausen am Rheinfall – 6 Personen festgenommen</title>
 <link>https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOVlxQ0x5amx6QndDZHFtQTZHTGp4dE9Ldkt0SGdCd0lJMkVZdXVDSW1YREJUc0FvZE5hbVYzNUlYdTlCS1JPZXgzLVdxLU9oX0ZLYzVGeDA0LWp1NmFKMlVfeWZYTG1ZMXRzQXpfWXJrc3AwQW1hQ2NrSHhpaDBtaFRXRUd1S2stZXFOOFFobDQwTFE0LUxmNkFuSVQzcWxKMGFiOTlzMUU4Zw?oc=5</link>
 <guid isPermaLink="false">pr|30.11.2026|polizeischliesstmoscheeinneuhausenamrheinfall6personenfestge</guid>
-<pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Presse · Nau] Neuhausen am Rheinfall SH: Vereinslokal mit Moschee polizeilich geschlossen</title>
-<link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSXpkbTZORXd1SkFQeFBhN1RmaUtZUlpYSElwU1FrUTh1dEhYVGhJQ045ZHdaeVk2NjRxanhNMWQtX2VrTDJGUFQyalNZMW5kRlhseWpqRFN2VFVtcnRyT0JxTmVaMHZKT1ZRdkEwQ2tzLUwxZU56TmtKZmdTTXFhbVU4dTB4dm5Yd25yR0FmREZqSHc0ZHZDY0VjOXVpb0VwMFlQaU80eTVsYUhOZGI4SG5xeHJvbUMyZ0ZN?oc=5</link>
-<guid isPermaLink="false">pr|30.11.2026|neuhausenamrheinfallshvereinslokalmitmoscheepolizeilichgesch</guid>
 <pubDate>Mon, 30 Nov 2026 12:00:00 +0100</pubDate>
 </item>
 </channel>
