@@ -5,12 +5,18 @@
 <link>https://neuhausen.ch/einwohnerrat</link>
 <description>Vorstösse, Berichte &amp; Anträge sowie Beschlüsse &amp; Protokolle des Einwohnerrats Neuhausen am Rheinfall. Automatisch aufbereitet.</description>
 <language>de-ch</language>
-<lastBuildDate>Mon, 28 Dec 2026 01:54:00 +0100</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 08:58:00 +0100</lastBuildDate>
 <item>
 <title>[Aktuelles] Öffnungszeiten über die Feiertage</title>
 <link>https://neuhausen.ch/aktuelles</link>
 <guid isPermaLink="false">ak|04.01.2027|Öffnungszeiten über die Feiertage</guid>
 <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+</item>
+<item>
+<title>[Presse · SHN] Im Hitzesommer verging Ivan Tomic die Lust aufs Fischen</title>
+<link>https://www.shn.ch/region/neuhausen/2026-12-28/im-hitzesommer-verging-ivan-tomic-die-lust-aufs-fischen</link>
+<guid isPermaLink="false">pr|28.12.2026|imhitzesommervergingivantomicdielustaufsfischen</guid>
+<pubDate>Mon, 28 Dec 2026 12:00:00 +0100</pubDate>
 </item>
 <item>
 <title>[Presse · Südkurier] Schock an Weihnachten: Unbeaufsichtigte Kerze löst großen Feuerwehreinsatz aus</title>
@@ -359,12 +365,6 @@
 <link>https://news.google.com/rss/articles/CBMikAFBVV95cUxNMWhpNmtXdm5sam14a1dfSkpVdldvbzEyVU9zdlN4NS1nTlRaRkpjY2Vrb0RqUHNkR29rS1pvenlHRDllVmw4RFlScS03Z2RtY3ZBbFphQjlGR3ZFTl9GdW41YmZyLTJfWE5TemIycVlOb2Yyb01QODVTaFZ4VlJ0TmtIVFZHa2ItSFZQMnlTRkE?oc=5</link>
 <guid isPermaLink="false">pr|04.12.2026|herbstarbeitenimnaturschutzgebiethasenbuck</guid>
 <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Aktuelles] S’Rindlisbachers – Vorstellungen vom 4. und 5. Dezember 2026 werden verschoben</title>
-<link>https://neuhausen.ch/aktuelles</link>
-<guid isPermaLink="false">ak|03.12.2026|S’Rindlisbachers – Vorstellungen vom 4. und 5. Dezember 2026 werden verschoben</guid>
-<pubDate>Thu, 03 Dec 2026 12:00:00 +0100</pubDate>
 </item>
 </channel>
 </rss>
