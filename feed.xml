@@ -5,12 +5,18 @@
 <link>https://neuhausen.ch/einwohnerrat</link>
 <description>Vorstösse, Berichte &amp; Anträge sowie Beschlüsse &amp; Protokolle des Einwohnerrats Neuhausen am Rheinfall. Automatisch aufbereitet.</description>
 <language>de-ch</language>
-<lastBuildDate>Tue, 29 Dec 2026 11:44:00 +0100</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 19:43:00 +0100</lastBuildDate>
 <item>
 <title>[Aktuelles] Öffnungszeiten über die Feiertage</title>
 <link>https://neuhausen.ch/aktuelles</link>
 <guid isPermaLink="false">ak|04.01.2027|Öffnungszeiten über die Feiertage</guid>
 <pubDate>Mon, 04 Jan 2027 12:00:00 +0100</pubDate>
+</item>
+<item>
+<title>[Presse · Schaffhausen24] 350 Parfüms im Gepäck</title>
+<link>https://news.google.com/rss/articles/CBMic0FVX3lxTE5SaGlfRUJLVnJ6emxxekZod3BXQk1BYWxvNHlWZHZNbG1mS3RwRXlZLXA5SkhUcTRkNzBWUHhPaXRiUHhaSE5rang5X0h1dzJ0RUNra3c3SEV5Q05Ca1lvNnVxSFZkNzRBN1poejZzazdoNU0?oc=5</link>
+<guid isPermaLink="false">pr|29.12.2026|350parfumsimgepack</guid>
+<pubDate>Tue, 29 Dec 2026 12:00:00 +0100</pubDate>
 </item>
 <item>
 <title>[Presse · SHN] Im Hitzesommer verging Ivan Tomic die Lust aufs Fischen</title>
@@ -358,12 +364,6 @@
 <title>[Presse · Schaffhausen24] Ein Jahr voller Volltreffer</title>
 <link>https://news.google.com/rss/articles/CBMifkFVX3lxTE96bzBPYUtyWmZVM2lCT0lXLS00aHVHUU1Kc0dTR0RSaWl1NGRETUtsaFZZMzd5QjFVLUM2VVBpSzVSSHR4dGMtVUNYZDI1RlRGeEYyaFBQNWNqS2FUV3RETHRIcEVBMmxiVWFhTHktLXgyTnU0RGJtSGczNGVpdw?oc=5</link>
 <guid isPermaLink="false">pr|04.12.2026|einjahrvollervolltreffer</guid>
-<pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
-</item>
-<item>
-<title>[Presse · Schaffhausen24] Fahrplanwechsel bei den vbsh</title>
-<link>https://news.google.com/rss/articles/CBMiekFVX3lxTE9GOEY2Z3pKcUgyU3dkSlVQeG5PMzZuX1IwLXFSYUlwUE9LNkdyYlpTbzhYMkpXQXc4X01XcHJtZkUzYTRQdkZ3QnpUQy1qUjF5V1NiV0NaRVBmN3RUdXg2QVBTYmwxdTJDZmRVMU1NeUlsSWhNZTZ1OTBB?oc=5</link>
-<guid isPermaLink="false">pr|04.12.2026|fahrplanwechselbeidenvbsh</guid>
 <pubDate>Fri, 04 Dec 2026 12:00:00 +0100</pubDate>
 </item>
 </channel>
